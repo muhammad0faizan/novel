@@ -714,20 +714,36 @@ function showOrderSuccess(orderData) {
 }
 
 if (viewBankDetails) {
-  viewBankDetails.addEventListener("click", function (event) {
-    event.preventDefault();
 
-    if (orderModal) {
-      orderModal.classList.remove("active");
-      orderModal.setAttribute("aria-hidden", "true");
-    }
+    viewBankDetails.addEventListener("click", function (event) {
 
-    document.body.classList.remove("modal-open");
+        event.preventDefault();
 
-    document.getElementById("payment")?.scrollIntoView({
-      behavior: "smooth"
+        // Get Success Modal directly
+        const successPopup = document.getElementById("orderModal");
+
+        // Close Popup
+        if (successPopup) {
+            successPopup.classList.remove("active");
+            successPopup.setAttribute("aria-hidden", "true");
+            successPopup.style.display = "none";
+        }
+
+        // Unlock page scrolling
+        document.body.classList.remove("modal-open");
+
+        // Scroll to Payment Section
+        const paymentSection = document.getElementById("payment");
+
+        if (paymentSection) {
+            paymentSection.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        }
+
     });
-  });
+
 }
 
 // ================================
