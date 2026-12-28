@@ -45,6 +45,7 @@ const summaryTotal = document.getElementById("summaryTotal");
 
 const orderModal = document.getElementById("orderModal");
 const closeModal = document.getElementById("closeModal");
+const viewBankDetails = document.getElementById("viewBankDetails");
 
 const generatedOrderCode =
     document.getElementById("generatedOrderCode");
@@ -712,6 +713,22 @@ function showOrderSuccess(orderData) {
 
 }
 
+if (viewBankDetails) {
+  viewBankDetails.addEventListener("click", function (event) {
+    event.preventDefault();
+
+    if (orderModal) {
+      orderModal.classList.remove("active");
+      orderModal.setAttribute("aria-hidden", "true");
+    }
+
+    document.body.classList.remove("modal-open");
+
+    document.getElementById("payment")?.scrollIntoView({
+      behavior: "smooth"
+    });
+  });
+}
 
 // ================================
 // CLOSE SUCCESS MODAL
