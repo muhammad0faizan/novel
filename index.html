@@ -875,67 +875,63 @@
 
   <div id="orderModal" class="modal" aria-hidden="true">
 
-    <div class="modal-backdrop"></div>
+  <div class="modal-backdrop"></div>
 
-    <div class="modal-content">
+  <div class="modal-content">
 
-      <button class="modal-close" id="closeModal" type="button" aria-label="Close">
-        ×
-      </button>
+    <button class="modal-close" id="closeModal" type="button" aria-label="Close">
+      ×
+    </button>
 
+    <div class="success-icon">
+      ✓
+    </div>
 
-      <div class="success-icon">
-        ✓
-      </div>
+    <span class="section-label">
+      ORDER RECEIVED
+    </span>
 
+    <h2>
+      Your Order Has Been Placed!
+    </h2>
 
-      <span class="section-label">
-        ORDER RECEIVED
+    <div class="order-code-box">
+
+      <span>
+        YOUR ORDER CODE
       </span>
 
+      <strong id="generatedOrderCode">
+        WM-000000
+      </strong>
 
-      <h2>
-        Your Order Has Been Placed!
-      </h2>
+      <button type="button" id="copyOrderCode" class="copy-code-btn">
+        Copy Code
+      </button>
 
+    </div>
+
+    <div class="modal-warning">
+
+      <strong>
+        Cash on Delivery (COD) is Not Available
+      </strong>
 
       <p>
-        Your order has been submitted successfully.
-        Please save your unique Order Code.
+        Please note that all orders require advance payment.
+        Your order will only be confirmed after successful
+        payment verification.
       </p>
 
+    </div>
 
-      <div class="order-code-box">
+    <div class="modal-actions">
 
-        <span>
-          YOUR ORDER CODE
-        </span>
+      <a href="#payment" id="viewBankDetails" class="btn btn-primary">
+        View Bank Account Details →
+      </a>
 
-        <strong id="generatedOrderCode">
-          WM-000000
-        </strong>
-
-        <button type="button" id="copyOrderCode" class="copy-code-btn">
-          Copy Code
-        </button>
-
-      </div>
-
-
-      <div class="modal-warning">
-
-        <strong>
-          Important — Payment Required
-        </strong>
-
-        <p>
-          Your order is NOT confirmed yet. Please make the payment
-          using the bank details and then send the payment screenshot
-          to the author's Instagram DM.
-        </p>
-
-      </div>
-
+    </div>
 
       <div class="modal-actions">
 
