@@ -11,7 +11,7 @@ const CONFIG = {
     bookPrice: 1999,
     originalPrice: 2600,
 
-    whatsappNumber: "923XXXXXXXXX",
+    whatsappNumber: "923091716326",
     instagramUsername: "itsmuhammadfaizan_",
     email: "your-email@gmail.com",
 
